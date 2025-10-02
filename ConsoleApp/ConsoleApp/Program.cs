@@ -29,11 +29,11 @@ int result = 0;
 switch(symbol[0])
 {
     case '&':
-        result = FirstNumber * SecondtNumber;
+        result = FirstNumber & SecondtNumber;
         break;
 
     case '|':
-        result = FirstNumber + SecondtNumber;
+        result = FirstNumber | SecondtNumber;
         break;
 
     case '^':
