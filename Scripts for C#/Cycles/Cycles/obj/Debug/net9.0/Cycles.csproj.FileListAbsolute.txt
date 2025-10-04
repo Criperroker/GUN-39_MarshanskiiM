@@ -1,0 +1,15 @@
+C:\Users\hejfe\GUN-39_MarshanskiiM\Scripts for C#\Cycles\Cycles\bin\Debug\net9.0\Cycles.exe
+C:\Users\hejfe\GUN-39_MarshanskiiM\Scripts for C#\Cycles\Cycles\bin\Debug\net9.0\Cycles.deps.json
+C:\Users\hejfe\GUN-39_MarshanskiiM\Scripts for C#\Cycles\Cycles\bin\Debug\net9.0\Cycles.runtimeconfig.json
+C:\Users\hejfe\GUN-39_MarshanskiiM\Scripts for C#\Cycles\Cycles\bin\Debug\net9.0\Cycles.dll
+C:\Users\hejfe\GUN-39_MarshanskiiM\Scripts for C#\Cycles\Cycles\bin\Debug\net9.0\Cycles.pdb
+C:\Users\hejfe\GUN-39_MarshanskiiM\Scripts for C#\Cycles\Cycles\obj\Debug\net9.0\Cycles.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hejfe\GUN-39_MarshanskiiM\Scripts for C#\Cycles\Cycles\obj\Debug\net9.0\Cycles.AssemblyInfoInputs.cache
+C:\Users\hejfe\GUN-39_MarshanskiiM\Scripts for C#\Cycles\Cycles\obj\Debug\net9.0\Cycles.AssemblyInfo.cs
+C:\Users\hejfe\GUN-39_MarshanskiiM\Scripts for C#\Cycles\Cycles\obj\Debug\net9.0\Cycles.csproj.CoreCompileInputs.cache
+C:\Users\hejfe\GUN-39_MarshanskiiM\Scripts for C#\Cycles\Cycles\obj\Debug\net9.0\Cycles.sourcelink.json
+C:\Users\hejfe\GUN-39_MarshanskiiM\Scripts for C#\Cycles\Cycles\obj\Debug\net9.0\Cycles.dll
+C:\Users\hejfe\GUN-39_MarshanskiiM\Scripts for C#\Cycles\Cycles\obj\Debug\net9.0\refint\Cycles.dll
+C:\Users\hejfe\GUN-39_MarshanskiiM\Scripts for C#\Cycles\Cycles\obj\Debug\net9.0\Cycles.pdb
+C:\Users\hejfe\GUN-39_MarshanskiiM\Scripts for C#\Cycles\Cycles\obj\Debug\net9.0\Cycles.genruntimeconfig.cache
+C:\Users\hejfe\GUN-39_MarshanskiiM\Scripts for C#\Cycles\Cycles\obj\Debug\net9.0\ref\Cycles.dll
